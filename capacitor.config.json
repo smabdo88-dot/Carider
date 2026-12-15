@@ -1,0 +1,6 @@
+{
+  "appId": "com.example.carspot",
+  "appName": "Carspot",
+  "webDir": "www",
+  "plugins": { "CapacitorHttp": { "enabled": true } }
+}
